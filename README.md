@@ -87,10 +87,10 @@ $ PYTHONPATH=src python3 -m unittest discover -s tests
 
 ## 構成
 
-- `src/kv_cache_sim/core.py` — 計算だけを行うモジュール
-- `src/kv_cache_sim/cli.py` — `calc` / `compare` サブコマンド
-- `examples/compare.json` — 比較用のサンプル構成
-- `tests/test_core.py` — 既知の参照値との照合を含むテスト
+- `src/kv_cache_sim/core.py`: 計算だけを行うモジュール
+- `src/kv_cache_sim/cli.py`: `calc` / `compare` サブコマンド
+- `examples/compare.json`: 比較用のサンプル構成
+- `tests/test_core.py`: 既知の参照値との照合を含むテスト
 
 ## 今後の予定（未実装）
 
